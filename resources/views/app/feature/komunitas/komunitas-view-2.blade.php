@@ -31,7 +31,7 @@
                     </p>
                 </div>
                 <div class="mt-6 text-right">
-                    <a href="https://t.me/+6282239891375" target="_blank"
+                    <a href="https://www.facebook.com/IntoTheLightID/" target="_blank"
                         class="px-3 py-2 text-sm font-medium font-poppins-regular text-center inline-flex items-center text-white  outline-white bg-[#121481] opacity-50 rounded-2xl shadow-slate-800 shadow-md hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 ">
                         Join Grup Disini
                         <svg class="w-6 h-6 ms-2 text-white me-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
@@ -55,7 +55,7 @@
                     </p>
                 </div>
                 <div class="mt-1 text-right">
-                    <a href="https://t.me/+6282239891375" target="_blank"
+                    <a href="https://www.facebook.com/groups/skizofrenia" target="_blank"
                         class="px-3 py-2 text-sm font-medium font-poppins-regular text-center inline-flex items-center text-white  outline-white bg-[#121481] opacity-50 rounded-2xl shadow-slate-800 shadow-md hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 ">
                         Join Grup Disini
                         <svg class="w-6 h-6 ms-2 text-white me-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
@@ -79,7 +79,7 @@
                     </p>
                 </div>
                 <div class="mt-1 text-right">
-                    <a href="https://t.me/+6282239891375" target="_blank"
+                    <a href="https://www.facebook.com/depressionwarriors.id/" target="_blank"
                         class="px-3 py-2 text-sm font-medium font-poppins-regular text-center inline-flex items-center text-white  outline-white bg-[#121481] opacity-50 rounded-2xl shadow-slate-800 shadow-md hover:bg-blue-800 focus:ring-4 focus:outline-none focus:ring-blue-300 ">
                         Join Grup Disini
                         <svg class="w-6 h-6 ms-2 text-white me-2" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"
